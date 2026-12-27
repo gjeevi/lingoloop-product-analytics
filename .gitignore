@@ -1,0 +1,8 @@
+# Generated data (re-create with: py generate_users.py)
+*.csv
+
+# Local backups
+backup/
+
+# Python
+__pycache__/
