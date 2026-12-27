@@ -30,9 +30,7 @@ I generated a realistic event dataset with Python, loaded it into PostgreSQL, an
 
 ## Dashboard
 
-*(Add screenshots to a `screenshots/` folder and link them here.)*
-
-<!-- ![Dashboard](screenshots/dashboard.png) -->
+![LingoLoop dashboard in Apache Superset](screenshots/dashboard.jpg)
 
 **Sections:**
 - **KPIs:** signups, first-lesson completion, activation rate, trial to paid conversion
@@ -102,6 +100,7 @@ lingoloop/
 │   ├── 06_retention_by_notifications.sql # D1–D30 retention, notifications on vs off
 │   └── 07_trial_conversion.sql           # trial → paid conversion
 ├── dashboard_export/          # Superset dashboard export (importable)
+├── screenshots/               # dashboard screenshot
 └── README.md
 ```
 
